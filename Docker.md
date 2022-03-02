@@ -1,9 +1,9 @@
 # How to install MongoDB on Docker
-> Requirements:
+## Requirements
 
 1. Docker must be installed on your computer
 
-> Steps:
+## Steps
 1. Run the command below to get the latest `mongodb` docker image:
 
 <code>sudo docker pull mongo</code>
